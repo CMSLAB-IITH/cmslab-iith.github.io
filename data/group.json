@@ -360,6 +360,22 @@
           "research": "Rajdip’s perspective on thermal grooving meets our work on active parameter tracking, alongside shared interests in phase-field modeling and microstructure evolution."
         },
         {
+          "name": "Prof. Amirtham Rajagopal",
+          "initials": "AR",
+          "note": "IIT Hyderabad",
+          "homepage": "https://www.rajcsml.com/",
+          "institute_profile": "https://www.iith.ac.in/ce/rajagopal/",
+          "institute_url": "https://iith.ac.in/",
+          "research": "Our collaboration with Preethi Kasirajan and J. N. Reddy developed a variational phase-field formulation for quasi-brittle fracture using natural-neighbor Galerkin discretization.",
+          "works": [
+            {
+              "kind": "Paper · 2020",
+              "title": "Phase field modeling of fracture in Quasi-Brittle materials using natural neighbor Galerkin method",
+              "url": "https://doi.org/10.1016/j.cma.2020.113019"
+            }
+          ]
+        },
+        {
           "name": "Prof. Akinori Yamanaka",
           "initials": "AY",
           "url": "https://en.tuat-global.jp/researcher/e-4581-2012/",
